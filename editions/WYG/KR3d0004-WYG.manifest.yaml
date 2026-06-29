@@ -1,0 +1,68 @@
+canonical_identifier: bkk:krp/KR3d0004/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3d0004/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 農桑衣食撮要
+  date: '2015-08-24 23:03:31.104457'
+  source:
+    repository: kanripo
+    path: KR3d0004
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3d0004_000-WYG.yaml, hash: 'sha256:c6ce5513bf1910f5694885c257fa11917232bd78aa107ba0a950a6dc62026f17'}
+  - {seq: 1, filename: KR3d0004_001-WYG.yaml, hash: 'sha256:99c07f60bd013620481480757cc1f69f50f599fc6be99159bb41463c318a5cba'}
+  - {seq: 2, filename: KR3d0004_002-WYG.yaml, hash: 'sha256:6913b36f975b5dacbe64e8661dc113442a5da757265580fe8ed08cef1b4e2fc5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3d0004_000-WYG.markers.yaml, hash: 'sha256:ee97ef9aa5abd91b2b4f83f517f2831678635262aee85c0e0323df879831517d'}
+  - {seq: 1, role: markers, filename: assets/KR3d0004_001-WYG.markers.yaml, hash: 'sha256:0d7ea775acec270546096e15a85f322605aaebb5a6f85411753ac0fc7ce6bf14'}
+  - {seq: 2, role: markers, filename: assets/KR3d0004_002-WYG.markers.yaml, hash: 'sha256:07c9beb7d7fc828a3c2a26591649e3692265256758428813dc26426ea2d8a5ac'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3d0004_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 316
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3d0004_WYG_000-3a
+    span:
+    - body
+    - 316
+    - 643
+  label: 原序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3d0004_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 6367
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3d0004_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 2852
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:ef34fb7dd3aee5d00c8b8533410cac59de717e91de5237dd60a024194cb9e0c3
